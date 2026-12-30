@@ -1,0 +1,12 @@
+@startuml
+    skinparam ClassAttributeIconSize 0
+    
+    class HinhChuNhat
+        {
+            -chieuDai : int
+            -chieuRong : int
+            +HinhChuNhat(chieuDai : int, chieuRong : int)
+            +tinhChuVi() : int
+            +tinhDienTich() : int
+        }
+@enduml
